@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameServer/GameServer.csproj" />
+  <Project Path="sem-1-lab-10-tests/sem-1-lab-10-tests.csproj" />
+</Solution>
