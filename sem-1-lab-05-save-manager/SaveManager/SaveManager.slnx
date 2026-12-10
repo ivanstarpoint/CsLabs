@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SaveManager.Tests/SaveManager.Tests.csproj" />
+  <Project Path="SaveManager.csproj" />
+</Solution>
